@@ -1,0 +1,8 @@
+[Unit]
+Description=Ollama Pod
+
+[Pod]
+PodName=ollama
+PublishPort=5678:5678
+PublishPort=11434:11434
+Network=llm.network

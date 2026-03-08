@@ -1,0 +1,13 @@
+[Unit]
+Description=Ollama container
+After=network.target
+
+[Container]
+ContainerName=ollama
+Image=docker.io/ollama/ollama:latest
+AutoUpdate=registry
+Volume=ollama.volume:/root/.ollama
+Pod=ollama.pod
+
+[Install]
+WantedBy=default.target
